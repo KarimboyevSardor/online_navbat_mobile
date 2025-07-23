@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Xizmat qo'shish"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:fontFamily="@font/roboto_medium"
+        android:textColor="@color/black"
+        android:layout_marginBottom="20dp"
+        android:id="@+id/label_tv"
+        />
+
+    <!-- Telefon raqam kiriting -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/service_name_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:hintEnabled="true"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:hint="Service nomi">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/service_name_et"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Telefon raqam kiriting -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/service_desc_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:hintEnabled="true"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:hint="Xizmat tavsifi">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/service_desc_et"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Bekor qilish"
+            android:id="@+id/cancel_btn"
+            android:textAllCaps="false"
+            android:background="@drawable/navbat_btn_back"
+            android:textColor="@color/white"
+            />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.2"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Qo'shish"
+            android:id="@+id/save_btn"
+            android:textAllCaps="false"
+            android:background="@drawable/navbat_btn_back"
+            android:textColor="@color/white"
+            />
+    </LinearLayout>
+
+</LinearLayout>

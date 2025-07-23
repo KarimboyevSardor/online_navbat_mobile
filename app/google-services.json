@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "505906654496",
+    "project_id": "online-navbat-d1718",
+    "storage_bucket": "online-navbat-d1718.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505906654496:android:207cda1a217b54b8423b45",
+        "android_client_info": {
+          "package_name": "com.sardor.onlinenavbat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCX0bzH3hnjpd0xVzymb7kZJD3iXE35vb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="main_color">#1A237E</color>
+    <color name="custom_light_text">#000000</color>
+    <color name="custom_light_hint">#808080</color>
+    <color name="custom_light_primary">#6200EE</color>
+    <color name="custom_light_button_bg">#03DAC5</color>
+    <color name="custom_light_button_text">#FFFFFF</color>
+    <color name="custom_light_card">#FFFFFF</color>
+    <color name="custom_light_icon_tint">#000000</color>
+    <color name="custom_dark_text">#FFFFFF</color>
+    <color name="custom_dark_hint">#AAAAAA</color>
+    <color name="custom_dark_primary">#BB86FC</color>
+    <color name="custom_dark_button_bg">#3700B3</color>
+    <color name="custom_dark_button_text">#FFFFFF</color>
+    <color name="custom_dark_card">#1E1E1E</color>
+    <color name="custom_dark_icon_tint">#FFFFFF</color>
+    <color name="blackwhite">#F5F5F5</color>
+
+</resources>

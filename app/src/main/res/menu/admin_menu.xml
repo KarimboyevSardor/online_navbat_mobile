@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/navbat_admin"
+        android:title="Navbatlar"
+        android:icon="@drawable/receipt_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        app:showAsAction="always"
+        />
+
+    <item
+        android:id="@+id/xizmat_admin"
+        android:title="Xizmatlar"
+        android:icon="@drawable/apps_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        app:showAsAction="always"
+        />
+
+    <item
+        android:id="@+id/profil_admin"
+        android:title="Profilim"
+        android:icon="@drawable/person_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        app:showAsAction="always"
+        />
+</menu>

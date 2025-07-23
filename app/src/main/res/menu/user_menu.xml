@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/navbat_olish_user"
+        android:title="Navbat olish"
+        android:icon="@drawable/receipt_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        app:showAsAction="always"
+        />
+
+    <item
+        android:id="@+id/hozirgi_navbat_user"
+        android:title="Navbatim"
+        android:icon="@drawable/schedule_24dp_e3e3e3"
+        app:showAsAction="always"
+        />
+
+    <item
+        android:id="@+id/barcha_navbatlar_user"
+        android:title="Barchasi"
+        android:icon="@drawable/history_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        app:showAsAction="always"
+        />
+    <item
+        android:id="@+id/profil_user"
+        android:title="Profilim"
+        android:icon="@drawable/person_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        app:showAsAction="always"
+        />
+</menu>
