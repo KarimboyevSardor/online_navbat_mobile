@@ -63,4 +63,10 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0")
 
     implementation("de.hdodenhof:circleimageview:3.1.0")
+
+    //logging interceptor
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+
+    //okhttp3
+    implementation("com.squareup.okhttp3:okhttp:5.0.0-alpha.2")
 }

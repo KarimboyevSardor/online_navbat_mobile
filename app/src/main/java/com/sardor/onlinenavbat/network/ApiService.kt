@@ -20,36 +20,36 @@ import retrofit2.http.PUT
 import retrofit2.http.Path
 
 interface ApiService {
-    @POST("api/auth/login")
+    @POST("auth/login")
     suspend fun signIn(@Body signInData: SignInData) : Response<SignInInfoData>
 
-    @POST("api/auth/register")
+    @POST("auth/register")
     suspend fun signUp(@Body signUpData: SignUpData) : Response<SignInInfoData>
 
-    @GET("api/services")
+    @GET("services")
     suspend fun getServices() : Response<MutableList<ServicesData>>
 
-    @GET("api/queues/user/{user_id}")
+    @GET("queues/user/{user_id}")
     suspend fun getQueueId(@Path("user_id") user_id: Long) : Response<MutableList<QueueUserData>>
 
-    @POST("api/queues")
+    @POST("queues")
     suspend fun senQueue(@Body sendQueue: SendQueue) : Response<GetQueue>
 
-    @GET("api/queues/user/all/{user_id}")
+    @GET("queues/user/all/{user_id}")
     suspend fun getHistoryQueue(@Path("user_id") user_id: Long) : Response<MutableList<QueueUserData>>
 
-    @GET("api/queues")
+    @GET("queues")
     suspend fun getAllQueue() : Response<MutableList<QueuesData>>
 
-    @PUT("api/queues/{id}")
+    @PUT("queues/{id}")
     suspend fun updateQueue(@Path("id") id: Long, @Body updateStatusData: UpdateStatusData) : Response<Mess>
 
-    @POST("api/services")
+    @POST("services")
     suspend fun addServices(@Body addServiceData: AddServiceData) : Response<Mess>
 
-    @PUT("api/services/{id}")
+    @PUT("services/{id}")
     suspend fun updateService(@Path("id") id:Long, @Body addServiceData: AddServiceData) : Response<Mess>
 
-    @DELETE("api/services/{id}")
+    @DELETE("services/{id}")
     suspend fun deleteService(@Path("id") id: Long) : Response<Mess>
 }
